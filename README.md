@@ -8,7 +8,7 @@ A static Zomato-inspired restaurant interface built to practice responsive layou
 - Restaurant category sections
 - Local bundled image assets
 - App-download section
-- Demonstration login form
+- Static navigation and restaurant discovery layout
 
 ## Technologies
 HTML, CSS, and JavaScript.
